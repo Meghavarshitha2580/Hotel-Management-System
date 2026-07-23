@@ -1,0 +1,31 @@
+# Megha's Restaurant - Hotel Menu Management System
+
+## Description
+A Java console-based Hotel Menu Management System.
+
+## Features
+- Customer Login
+- Returning Customer Discount
+- Veg & Non-Veg Menu
+- Add to Cart
+- Bill Generation
+- Payment (UPI/Card/Cash)
+- Thank You Message
+
+## Technologies Used
+- Java
+- File Handling
+- Object-Oriented Programming
+
+## How to Run
+
+Compile:
+```bash
+javac HotelMenu.java
+```
+
+Run:
+```bash
+java HotelMenu
+```
+
